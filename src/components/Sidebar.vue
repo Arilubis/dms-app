@@ -10,28 +10,34 @@
     <nav class="flex flex-col gap-3">
 
       <!-- Home -->
-<button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
-  <span class="material-icons">home</span>
-  <span>Home</span>
-</button>
+      <button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
+        <span class="material-icons">home</span>
+        <span>Home</span>
+      </button>
 
-<!-- Add Document -->
-<button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
-  <span class="material-icons">note_add</span>
-  <span>Add Document</span>
-</button>
+      <!-- Add Document -->
+      <button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
+        <span class="material-icons">note_add</span>
+        <span>Add Document</span>
+      </button>
 
-<!-- View Document -->
-<button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
-  <span class="material-icons">description</span>
-  <span>View Document</span>
-</button>
+      <!-- View Document -->
+      <button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
+        <span class="material-icons">description</span>
+        <span>View Document</span>
+      </button>
 
-<!-- Pengaturan -->
-<button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
-  <span class="material-icons">settings</span>
-  <span>Pengaturan</span>
-</button>
+      <!-- Arsip -->
+      <button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
+        <span class="material-icons">archive</span>
+        <span>Arsip</span>
+      </button>
+
+      <!-- Pengaturan -->
+      <button class="flex items-center gap-3 hover:bg-gray-700 p-2 rounded">
+        <span class="material-icons">settings</span>
+        <span>Pengaturan</span>
+      </button>
 
     </nav>
   </div>

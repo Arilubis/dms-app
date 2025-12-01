@@ -16,9 +16,8 @@
     <!-- Quick Menu -->
     <h3 class="text-lg font-semibold mb-3">Akses Cepat</h3>
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
-      <QuickActionCard icon="➕" label="Tambah Surat" />
-      <QuickActionCard icon="📄" label="Data Dokumen" />
-      <QuickActionCard icon="📝" label="Disposisi" />
+      <QuickActionCard icon="➕" label="Add Document" />
+      <QuickActionCard icon="📄" label="View Document" />
       <QuickActionCard icon="📦" label="Arsip" />
     </div>
 
